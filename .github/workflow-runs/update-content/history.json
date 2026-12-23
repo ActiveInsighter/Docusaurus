@@ -1,5 +1,24 @@
 [
   {
+    "run_id": "51206049516",
+    "run_number": 238,
+    "run_attempt": 1,
+    "workflow": "Update generated docs",
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "branch": "main",
+    "head_sha": "cc747569fd37549636a81dda7b48b9cca7d45453",
+    "actor": "ActiveInsighter",
+    "triggering_actor": "ActiveInsighter",
+    "created_at": "2026-12-23T00:14:40Z",
+    "run_started_at": "2026-12-23T00:14:40Z",
+    "updated_at": "2026-12-23T00:20:27Z",
+    "run_url": "https://github.com/ActiveInsighter/Docusaurus/actions/runs/51206049516",
+    "jobs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/51206049516/jobs",
+    "logs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/51206049516/logs"
+  },
+  {
     "run_id": "50949762309",
     "run_number": 237,
     "run_attempt": 1,
@@ -169,24 +188,5 @@
     "run_url": "https://github.com/ActiveInsighter/Docusaurus/actions/runs/49249002845",
     "jobs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/49249002845/jobs",
     "logs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/49249002845/logs"
-  },
-  {
-    "run_id": "49086959129",
-    "run_number": 228,
-    "run_attempt": 1,
-    "workflow": "Update generated docs",
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "failure",
-    "branch": "main",
-    "head_sha": "5ab4e859fc9436960f51ffdbc9e0bf6765fcec1c",
-    "actor": "ActiveInsighter",
-    "triggering_actor": "ActiveInsighter",
-    "created_at": "2026-12-13T08:25:19Z",
-    "run_started_at": "2026-12-13T08:25:19Z",
-    "updated_at": "2026-12-13T08:26:56Z",
-    "run_url": "https://github.com/ActiveInsighter/Docusaurus/actions/runs/49086959129",
-    "jobs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/49086959129/jobs",
-    "logs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/49086959129/logs"
   }
 ]
