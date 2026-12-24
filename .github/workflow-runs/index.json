@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T00:20:46.151Z",
+  "generated_at": "2026-12-24T00:08:53.184Z",
   "retention": {
     "per_workflow": 10,
     "global": 10
   },
   "latest_run": {
-    "run_id": "51206049516",
-    "run_number": 238,
+    "run_id": "51469259888",
+    "run_number": 239,
     "run_attempt": 1,
     "workflow": "Update generated docs",
     "event": "schedule",
     "status": "completed",
     "conclusion": "success",
     "branch": "main",
-    "head_sha": "cc747569fd37549636a81dda7b48b9cca7d45453",
+    "head_sha": "5bcf304d247d3e7cd50df6ef8032234f44485924",
     "actor": "ActiveInsighter",
     "triggering_actor": "ActiveInsighter",
-    "created_at": "2026-12-23T00:14:40Z",
-    "run_started_at": "2026-12-23T00:14:40Z",
-    "updated_at": "2026-12-23T00:20:27Z",
-    "run_url": "https://github.com/ActiveInsighter/Docusaurus/actions/runs/51206049516",
-    "jobs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/51206049516/jobs",
-    "logs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/51206049516/logs",
+    "created_at": "2026-12-24T00:03:17Z",
+    "run_started_at": "2026-12-24T00:03:17Z",
+    "updated_at": "2026-12-24T00:08:34Z",
+    "run_url": "https://github.com/ActiveInsighter/Docusaurus/actions/runs/51469259888",
+    "jobs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/51469259888/jobs",
+    "logs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/51469259888/logs",
     "workflow_key": "update-content",
     "workflow_file": "update-content.yml"
   },
@@ -48,6 +48,27 @@
     "workflow_file": "update-content.yml"
   },
   "recent_runs": [
+    {
+      "run_id": "51469259888",
+      "run_number": 239,
+      "run_attempt": 1,
+      "workflow": "Update generated docs",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "branch": "main",
+      "head_sha": "5bcf304d247d3e7cd50df6ef8032234f44485924",
+      "actor": "ActiveInsighter",
+      "triggering_actor": "ActiveInsighter",
+      "created_at": "2026-12-24T00:03:17Z",
+      "run_started_at": "2026-12-24T00:03:17Z",
+      "updated_at": "2026-12-24T00:08:34Z",
+      "run_url": "https://github.com/ActiveInsighter/Docusaurus/actions/runs/51469259888",
+      "jobs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/51469259888/jobs",
+      "logs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/51469259888/logs",
+      "workflow_key": "update-content",
+      "workflow_file": "update-content.yml"
+    },
     {
       "run_id": "51206049516",
       "run_number": 238,
@@ -236,27 +257,6 @@
       "logs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/49569126567/logs",
       "workflow_key": "update-content",
       "workflow_file": "update-content.yml"
-    },
-    {
-      "run_id": "49249002845",
-      "run_number": 229,
-      "run_attempt": 1,
-      "workflow": "Update generated docs",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "branch": "main",
-      "head_sha": "31e72c32fff89d56fdda14fe1049343e99154860",
-      "actor": "ActiveInsighter",
-      "triggering_actor": "ActiveInsighter",
-      "created_at": "2026-12-14T08:56:27Z",
-      "run_started_at": "2026-12-14T08:56:27Z",
-      "updated_at": "2026-12-14T09:01:49Z",
-      "run_url": "https://github.com/ActiveInsighter/Docusaurus/actions/runs/49249002845",
-      "jobs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/49249002845/jobs",
-      "logs_url": "https://api.github.com/repos/ActiveInsighter/Docusaurus/actions/runs/49249002845/logs",
-      "workflow_key": "update-content",
-      "workflow_file": "update-content.yml"
     }
   ],
   "workflows": [
@@ -273,7 +273,7 @@
       "workflow_file": "update-content.yml",
       "workflow": "Update generated docs",
       "retained_run_count": 10,
-      "latest_run_id": "51206049516",
+      "latest_run_id": "51469259888",
       "latest_failed_run_id": "49760580157"
     },
     {
